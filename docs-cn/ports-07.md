@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Aspect Ratio Banners`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR Aspect Ratio Banners"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>prescale_factor · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR Aspect Ratio Banners · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,15 +46,7 @@ flowchart LR
 
 工作流标识 `CR Aspect Ratio Social Media`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR Aspect Ratio Social Media"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>prescale_factor · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR Aspect Ratio Social Media · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,15 +71,7 @@ flowchart LR
 
 工作流标识 `CR SD1.5 Aspect Ratio`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR SD1.5 Aspect Ratio"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>batch_size · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR SD1.5 Aspect Ratio · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,15 +94,7 @@ flowchart LR
 
 工作流标识 `CR SDXL Aspect Ratio`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR SDXL Aspect Ratio"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>batch_size · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR SDXL Aspect Ratio · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +117,7 @@ flowchart LR
 
 工作流标识 `CR_Aspect Ratio For Print`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR_Aspect Ratio For Print"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>prescale_factor · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR_Aspect Ratio For Print · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +142,7 @@ flowchart LR
 
 工作流标识 `CR Apply ControlNet`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["CR Apply ControlNet"]
-    A["conditioning · CONDITIONING<br/>control_net · CONTROL_NET<br/>image · IMAGE<br/>switch · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["CONDITIONING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🕹️ CR Apply ControlNet · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +160,7 @@ flowchart LR
 
 工作流标识 `CR Apply Multi-ControlNet`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["CR Apply Multi-ControlNet"]
-    A["base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>switch · COMBO<br/>controlnet_stack · CONTROL_NET_STACK"] -->|必填| N
-    N -->|输出| Z["base_pos · CONDITIONING<br/>base_neg · CONDITIONING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🕹️ CR Apply Multi-ControlNet · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +178,7 @@ flowchart LR
 
 工作流标识 `CR Multi-ControlNet Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["CR Multi-ControlNet Stack"]
-    B["switch_1 · COMBO<br/>controlnet_1 · COMBO<br/>controlnet_strength_1 · FLOAT<br/>start_percent_1 · FLOAT<br/>另有 15 项"] -->|可选| N
-    N -->|输出| Z["CONTROLNET_STACK · CONTROL_NET_STACK<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🕹️ CR Multi-ControlNet Stack · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,15 +210,7 @@ flowchart LR
 
 工作流标识 `CR Load Animation Frames`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/⌨️ IO`
 
-```mermaid
-flowchart LR
-    N["CR Load Animation Frames"]
-    A["image_sequence_folder · COMBO<br/>start_index · INT<br/>max_frames · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⌨️ CR Load Animation Frames · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -298,17 +226,7 @@ flowchart LR
 
 工作流标识 `CR Load Flow Frames`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/⌨️ IO`
 
-```mermaid
-flowchart LR
-    N["CR Load Flow Frames"]
-    A["input_folder · COMBO<br/>sort_by · COMBO<br/>current_frame · INT<br/>skip_start_frames · INT"] -->|必填| N
-    B["input_path · STRING<br/>file_pattern · STRING"] -->|可选| N
-    N -->|输出| Z["current_image · IMAGE<br/>previous_image · IMAGE<br/>current_frame · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⌨️ CR Load Flow Frames · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

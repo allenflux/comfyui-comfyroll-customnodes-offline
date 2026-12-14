@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-15.md)　·　[下一页](ports-17.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Integer Multiple`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/⚙️ Other`
 
-```mermaid
-flowchart LR
-    N["CR Integer Multiple"]
-    A["integer · INT<br/>multiple · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Integer Multiple · 接线图](art/node-151.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `CR Math Operation`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/⚙️ Other`
 
-```mermaid
-flowchart LR
-    N["CR Math Operation"]
-    A["a · FLOAT<br/>operation · COMBO<br/>decimal_places · INT"] -->|必填| N
-    N -->|输出| Z["a · FLOAT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Math Operation · 接线图](art/node-152.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,15 +52,7 @@ flowchart LR
 
 工作流标识 `CR Select ISO Size`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/⚙️ Other`
 
-```mermaid
-flowchart LR
-    N["CR Select ISO Size"]
-    A["iso_size · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Select ISO Size · 接线图](art/node-153.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `CR Select Resize Method`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/⚙️ Other`
 
-```mermaid
-flowchart LR
-    N["CR Select Resize Method"]
-    A["method · COMBO"] -->|必填| N
-    N -->|输出| Z["method · *<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Select Resize Method · 接线图](art/node-154.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +81,7 @@ flowchart LR
 
 工作流标识 `CR Value`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/⚙️ Other`
 
-```mermaid
-flowchart LR
-    N["CR Value"]
-    A["value · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Value · 接线图](art/node-155.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,15 +96,7 @@ flowchart LR
 
 工作流标识 `CR Random Hex Color`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random Hex Color"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["hex_color1 · STRING<br/>hex_color2 · STRING<br/>hex_color3 · STRING<br/>hex_color4 · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random Hex Color · 接线图](art/node-156.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +113,7 @@ flowchart LR
 
 工作流标识 `CR Random Multiline Colors`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random Multiline Colors"]
-    A["seed · INT<br/>value_type · COMBO<br/>rows · INT"] -->|必填| N
-    N -->|输出| Z["multiline_text · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random Multiline Colors · 接线图](art/node-157.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +129,7 @@ flowchart LR
 
 工作流标识 `CR Random Multiline Values`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random Multiline Values"]
-    A["seed · INT<br/>value_type · COMBO<br/>rows · INT<br/>string_length · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["multiline_text · *<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random Multiline Values · 接线图](art/node-158.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +148,7 @@ flowchart LR
 
 工作流标识 `CR Random Panel Codes`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random Panel Codes"]
-    A["seed · INT<br/>rows · INT<br/>string_length · INT<br/>values · STRING"] -->|必填| N
-    N -->|输出| Z["multiline_text · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random Panel Codes · 接线图](art/node-159.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +165,7 @@ flowchart LR
 
 工作流标识 `CR Random RGB`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random RGB"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["rgb_1 · STRING<br/>rgb_2 · STRING<br/>rgb_3 · STRING<br/>rgb_4 · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random RGB · 接线图](art/node-160.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

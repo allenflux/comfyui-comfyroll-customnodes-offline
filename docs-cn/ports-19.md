@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-18.md)　·　[下一页](ports-20.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Index Increment`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔢 Index`
 
-```mermaid
-flowchart LR
-    N["CR Index Increment"]
-    A["index · INT<br/>interval · INT"] -->|必填| N
-    N -->|输出| Z["index · INT<br/>interval · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Index Increment · 接线图](art/node-181.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `CR Index Multiply`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔢 Index`
 
-```mermaid
-flowchart LR
-    N["CR Index Multiply"]
-    A["index · INT<br/>factor · INT"] -->|必填| N
-    N -->|输出| Z["index · INT<br/>factor · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Index Multiply · 接线图](art/node-182.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `CR Index Reset`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔢 Index`
 
-```mermaid
-flowchart LR
-    N["CR Index Reset"]
-    A["index · INT<br/>reset_to · INT"] -->|必填| N
-    N -->|输出| Z["index · INT<br/>reset_to · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Index Reset · 接线图](art/node-183.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `CR Trigger`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔢 Index`
 
-```mermaid
-flowchart LR
-    N["CR Trigger"]
-    A["index · INT<br/>trigger_value · INT"] -->|必填| N
-    N -->|输出| Z["index · INT<br/>trigger · BOOLEAN<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Trigger · 接线图](art/node-184.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +85,7 @@ flowchart LR
 
 工作流标识 `CR Multiline Text`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Multiline Text"]
-    A["text · STRING<br/>convert_from_csv · BOOLEAN<br/>csv_quote_char · STRING<br/>remove_chars · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["multiline_text · *<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Multiline Text · 接线图](art/node-185.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,15 +104,7 @@ flowchart LR
 
 工作流标识 `CR Save Text To File`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Save Text To File"]
-    A["multiline_text · STRING<br/>output_file_path · STRING<br/>file_name · STRING<br/>file_extension · COMBO"] -->|必填| N
-    N -->|输出| Z["show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Save Text To File · 接线图](art/node-186.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,17 +122,7 @@ flowchart LR
 
 工作流标识 `CR Split String`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Split String"]
-    A["text · STRING"] -->|必填| N
-    B["delimiter · STRING"] -->|可选| N
-    N -->|输出| Z["string_1 · *<br/>string_2 · *<br/>string_3 · *<br/>string_4 · *<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Split String · 接线图](art/node-187.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -198,15 +140,7 @@ flowchart LR
 
 工作流标识 `CR Text`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Text"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["text · *<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Text · 接线图](art/node-188.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,15 +154,7 @@ flowchart LR
 
 工作流标识 `CR Text Concatenate`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Text Concatenate"]
-    B["text1 · STRING<br/>text2 · STRING<br/>separator · STRING"] -->|可选| N
-    N -->|输出| Z["STRING · *<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Text Concatenate · 接线图](art/node-189.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,15 +170,7 @@ flowchart LR
 
 工作流标识 `CR Text Length`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔤 Text`
 
-```mermaid
-flowchart LR
-    N["CR Text Length"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔤 CR Text Length · 接线图](art/node-190.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

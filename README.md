@@ -1,25 +1,20 @@
-# ComfyUI Comfyroll CustomNodes
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Comfyroll Custom Nodes · 按画幅预设批量设置图像尺寸"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/163-cr-color-panel.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 为批量出图和动画制作提供画幅预设、模型与 LoRA 组合、分支开关及参数调度工具。可以先统一宽高比，再让多个分支共用同一组生成设置。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/163-cr-color-panel.json)　·　[打包说明](PACKAGING.md)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["选择画幅预设"] --> B["设定横竖方向"] --> C["指定批量大小"] --> D["输出空潜变量"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![选择画幅预设 → 设定横竖方向 → 指定批量大小 → 输出空潜变量](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **1.0.6**　·　**199** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfyui-comfyroll-customnodes-offline@1.0.6 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install comfyui-comfyroll-customnodes-offline@1.0.6 --mode local --no
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -234,6 +229,10 @@ comfy node install comfyui-comfyroll-customnodes-offline@1.0.6 --mode local --no
 | [🔧 CR String To Boolean](docs-cn/ports-20.md#node-197) | `CR String To Boolean` | 1 / 0 | `BOOLEAN` · `STRING` |
 | [🔧 CR String To Combo](docs-cn/ports-20.md#node-198) | `CR String To Combo` | 1 / 0 | `*` · `STRING` |
 | [🔧 CR String To Number](docs-cn/ports-20.md#node-199) | `CR String To Number` | 2 / 0 | `INT` · `FLOAT` · `STRING` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

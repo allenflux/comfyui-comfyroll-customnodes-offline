@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-11.md)　·　[下一页](ports-13.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Diamond Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Diamond Panel"]
-    A["image · IMAGE<br/>pattern · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Diamond Panel · 接线图](art/node-111.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `CR Feathered Border`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Feathered Border"]
-    A["image · IMAGE<br/>top_thickness · INT<br/>bottom_thickness · INT<br/>left_thickness · INT<br/>另有 3 项"] -->|必填| N
-    B["border_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Feathered Border · 接线图](art/node-112.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `CR Half Drop Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Half Drop Panel"]
-    A["image · IMAGE<br/>pattern · COMBO"] -->|必填| N
-    B["drop_percentage · FLOAT"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Half Drop Panel · 接线图](art/node-113.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,17 +73,7 @@ flowchart LR
 
 工作流标识 `CR Image Border`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Image Border"]
-    A["image · IMAGE<br/>top_thickness · INT<br/>bottom_thickness · INT<br/>left_thickness · INT<br/>另有 4 项"] -->|必填| N
-    B["border_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Image Border · 接线图](art/node-114.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,17 +95,7 @@ flowchart LR
 
 工作流标识 `CR Image Grid Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Image Grid Panel"]
-    A["images · IMAGE<br/>border_thickness · INT<br/>border_color · COMBO<br/>outline_thickness · INT<br/>另有 2 项"] -->|必填| N
-    B["border_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Image Grid Panel · 接线图](art/node-115.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,17 +115,7 @@ flowchart LR
 
 工作流标识 `CR Image Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Image Panel"]
-    A["image_1 · IMAGE<br/>border_thickness · INT<br/>border_color · COMBO<br/>outline_thickness · INT<br/>另有 2 项"] -->|必填| N
-    B["image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>border_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Image Panel · 接线图](art/node-116.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -196,15 +138,7 @@ flowchart LR
 
 工作流标识 `CR Overlay Transparent Image`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Overlay Transparent Image"]
-    A["back_image · IMAGE<br/>overlay_image · IMAGE<br/>transparency · FLOAT<br/>offset_x · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Overlay Transparent Image · 接线图](art/node-117.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,17 +157,7 @@ flowchart LR
 
 工作流标识 `CR Page Layout`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Page Layout"]
-    A["layout_options · COMBO<br/>image_panel · IMAGE<br/>header_height · INT<br/>header_text · STRING<br/>另有 11 项"] -->|必填| N
-    B["font_color_hex · STRING<br/>border_color_hex · STRING<br/>bg_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Page Layout · 接线图](art/node-118.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -264,17 +188,7 @@ flowchart LR
 
 工作流标识 `CR Simple Text Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Simple Text Panel"]
-    A["panel_width · INT<br/>panel_height · INT<br/>text · STRING<br/>font_name · COMBO<br/>另有 7 项"] -->|必填| N
-    B["font_color_hex · STRING<br/>bg_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Simple Text Panel · 接线图](art/node-119.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -300,17 +214,7 @@ flowchart LR
 
 工作流标识 `CR Binary Pattern`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌈 Pattern`
 
-```mermaid
-flowchart LR
-    N["CR Binary Pattern"]
-    A["binary_pattern · STRING<br/>width · INT<br/>height · INT<br/>background_color · COMBO<br/>另有 6 项"] -->|必填| N
-    B["bg_color_hex · STRING<br/>color0_hex · STRING<br/>color1_hex · STRING<br/>outline_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🟥 CR Binary Pattern · 接线图](art/node-120.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `CR Model List`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Model List (Legacy)"]
-    A["ckpt_name1 · COMBO<br/>alias1 · STRING<br/>ckpt_name2 · COMBO<br/>alias2 · STRING<br/>另有 6 项"] -->|必填| N
-    B["model_list · MODEL_LIST"] -->|可选| N
-    N -->|输出| Z["MODEL_LIST<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Model List (Legacy) · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,15 +45,7 @@ flowchart LR
 
 工作流标识 `CR Prompt List Keyframes`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Prompt List Keyframes (Legacy)"]
-    A["prompt_list · PROMPT_LIST<br/>keyframe_format · COMBO"] -->|必填| N
-    N -->|输出| Z["keyframe_list · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Prompt List Keyframes (Legacy) · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,17 +60,7 @@ flowchart LR
 
 工作流标识 `CR Simple Prompt List`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Simple Prompt List (Legacy)"]
-    A["prompt_1 · STRING<br/>prompt_2 · STRING<br/>prompt_3 · STRING<br/>prompt_4 · STRING<br/>另有 1 项"] -->|必填| N
-    B["simple_prompt_list · SIMPLE_PROMPT_LIST"] -->|可选| N
-    N -->|输出| Z["SIMPLE_PROMPT_LIST<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Simple Prompt List (Legacy) · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +79,7 @@ flowchart LR
 
 工作流标识 `CR Simple Prompt List Keyframes`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Simple Prompt List Keyframes (Legacy)"]
-    A["simple_prompt_list · SIMPLE_PROMPT_LIST<br/>keyframe_interval · INT<br/>loops · INT<br/>transition_type · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["keyframe_list · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Simple Prompt List Keyframes (Legacy) · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +99,7 @@ flowchart LR
 
 工作流标识 `CR Text List Simple`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Text List Simple (Legacy)"]
-    B["text_1 · STRING<br/>text_2 · STRING<br/>text_3 · STRING<br/>text_4 · STRING<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["TEXT_LIST_SIMPLE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Text List Simple (Legacy) · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,15 +118,7 @@ flowchart LR
 
 工作流标识 `CR Bit Schedule`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📋 Schedule`
 
-```mermaid
-flowchart LR
-    N["CR Bit Schedule"]
-    A["binary_string · STRING<br/>interval · INT<br/>loops · INT"] -->|必填| N
-    N -->|输出| Z["SCHEDULE · STRING<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📋 CR Bit Schedule · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,17 +134,7 @@ flowchart LR
 
 工作流标识 `CR Central Schedule`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📋 Schedule`
 
-```mermaid
-flowchart LR
-    N["CR Central Schedule"]
-    A["schedule_1 · STRING<br/>schedule_type1 · COMBO<br/>schedule_alias1 · STRING<br/>schedule_2 · STRING<br/>另有 6 项"] -->|必填| N
-    B["schedule · SCHEDULE"] -->|可选| N
-    N -->|输出| Z["SCHEDULE<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📋 CR Central Schedule · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,15 +158,7 @@ flowchart LR
 
 工作流标识 `CR Combine Schedules`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📋 Schedule`
 
-```mermaid
-flowchart LR
-    N["CR Combine Schedules"]
-    B["schedule_1 · SCHEDULE<br/>schedule_2 · SCHEDULE<br/>schedule_3 · SCHEDULE<br/>schedule_4 · SCHEDULE"] -->|可选| N
-    N -->|输出| Z["SCHEDULE<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📋 CR Combine Schedules · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +175,7 @@ flowchart LR
 
 工作流标识 `CR Load Schedule From File`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📋 Schedule`
 
-```mermaid
-flowchart LR
-    N["CR Load Schedule From File"]
-    A["input_file_path · STRING<br/>file_name · STRING<br/>file_extension · COMBO"] -->|必填| N
-    N -->|输出| Z["SCHEDULE<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📋 CR Load Schedule From File · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -269,15 +191,7 @@ flowchart LR
 
 工作流标识 `CR Output Schedule To File`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📋 Schedule`
 
-```mermaid
-flowchart LR
-    N["CR Output Schedule To File"]
-    A["output_file_path · STRING<br/>file_name · STRING<br/>file_extension · COMBO<br/>schedule · SCHEDULE"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📋 CR Output Schedule To File · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-10.md)　·　[下一页](ports-12.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Encode Scheduled Prompts`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📝 Prompt`
 
-```mermaid
-flowchart LR
-    N["CR Encode Scheduled Prompts"]
-    A["clip · CLIP<br/>current_prompt · STRING<br/>next_prompt · STRING<br/>weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📝 CR Encode Scheduled Prompts · 接线图](art/node-101.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `CR Keyframe List`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/📝 Prompt`
 
-```mermaid
-flowchart LR
-    N["CR Keyframe List"]
-    A["keyframe_list · STRING<br/>keyframe_format · COMBO"] -->|必填| N
-    N -->|输出| Z["keyframe_list · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📝 CR Keyframe List · 接线图](art/node-102.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `CR Gradient Float`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🔢 Interpolate`
 
-```mermaid
-flowchart LR
-    N["CR Gradient Float"]
-    A["start_value · FLOAT<br/>end_value · FLOAT<br/>start_frame · INT<br/>frame_duration · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Gradient Float · 接线图](art/node-103.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +72,7 @@ flowchart LR
 
 工作流标识 `CR Gradient Integer`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🔢 Interpolate`
 
-```mermaid
-flowchart LR
-    N["CR Gradient Integer"]
-    A["start_value · INT<br/>end_value · INT<br/>start_frame · INT<br/>frame_duration · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Gradient Integer · 接线图](art/node-104.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +91,7 @@ flowchart LR
 
 工作流标识 `CR Increment Float`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🔢 Interpolate`
 
-```mermaid
-flowchart LR
-    N["CR Increment Float"]
-    A["start_value · FLOAT<br/>step · FLOAT<br/>start_frame · INT<br/>frame_duration · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Increment Float · 接线图](art/node-105.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +111,7 @@ flowchart LR
 
 工作流标识 `CR Increment Integer`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🔢 Interpolate`
 
-```mermaid
-flowchart LR
-    N["CR Increment Integer"]
-    A["start_value · INT<br/>step · INT<br/>start_frame · INT<br/>frame_duration · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Increment Integer · 接线图](art/node-106.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -179,15 +131,7 @@ flowchart LR
 
 工作流标识 `CR Interpolate Latents`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🔢 Interpolate`
 
-```mermaid
-flowchart LR
-    N["CR Interpolate Latents"]
-    A["latent1 · LATENT<br/>latent2 · LATENT<br/>weight · FLOAT<br/>method · COMBO"] -->|必填| N
-    N -->|输出| Z["LATENT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔢 CR Interpolate Latents · 接线图](art/node-107.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +148,7 @@ flowchart LR
 
 工作流标识 `CR Current Frame`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🛠️ Utils`
 
-```mermaid
-flowchart LR
-    N["CR Current Frame"]
-    A["index · INT<br/>print_to_console · COMBO"] -->|必填| N
-    N -->|输出| Z["index · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🛠️ CR Current Frame · 接线图](art/node-108.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +162,7 @@ flowchart LR
 
 工作流标识 `CR Debatch Frames`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/🛠️ Utils`
 
-```mermaid
-flowchart LR
-    N["CR Debatch Frames"]
-    A["frames · IMAGE"] -->|必填| N
-    N -->|输出| Z["debatched_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🛠️ CR Debatch Frames · 接线图](art/node-109.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,17 +175,7 @@ flowchart LR
 
 工作流标识 `CR Color Panel`　·　菜单 `🧩 Comfyroll Studio/👾 Graphics/🌁 Layout`
 
-```mermaid
-flowchart LR
-    N["CR Color Panel"]
-    A["panel_width · INT<br/>panel_height · INT<br/>fill_color · COMBO"] -->|必填| N
-    B["fill_color_hex · STRING"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌁 CR Color Panel · 接线图](art/node-110.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-16.md)　·　[下一页](ports-18.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Random RGB Gradient`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🎲 Random`
 
-```mermaid
-flowchart LR
-    N["CR Random RGB Gradient"]
-    A["seed · INT<br/>rows · INT"] -->|必填| N
-    N -->|输出| Z["multiline_text · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🎲 CR Random RGB Gradient · 接线图](art/node-161.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `CR Set Switch From String`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Conditional`
 
-```mermaid
-flowchart LR
-    N["CR Set Switch From String"]
-    A["text · STRING"] -->|必填| N
-    B["switch_1 · STRING<br/>switch_2 · STRING<br/>switch_3 · STRING<br/>switch_4 · STRING"] -->|可选| N
-    N -->|输出| Z["switch · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Set Switch From String · 接线图](art/node-162.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,15 +54,7 @@ flowchart LR
 
 工作流标识 `CR Set Value On Binary`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Conditional`
 
-```mermaid
-flowchart LR
-    N["CR Set Value On Binary"]
-    A["binary · INT<br/>value_if_1 · FLOAT<br/>value_if_0 · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT<br/>FLOAT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Set Value On Binary · 接线图](art/node-163.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,15 +71,7 @@ flowchart LR
 
 工作流标识 `CR Set Value On Boolean`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Conditional`
 
-```mermaid
-flowchart LR
-    N["CR Set Value On Boolean"]
-    A["boolean · BOOLEAN<br/>value_if_true · FLOAT<br/>value_if_false · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT<br/>FLOAT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Set Value On Boolean · 接线图](art/node-164.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,17 +88,7 @@ flowchart LR
 
 工作流标识 `CR Set Value on String`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Conditional`
 
-```mermaid
-flowchart LR
-    N["CR Set Value on String"]
-    A["text · STRING"] -->|必填| N
-    B["test_string · STRING<br/>value_if_true · STRING<br/>value_if_false · STRING"] -->|可选| N
-    N -->|输出| Z["STRING · *<br/>BOOLEAN<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Set Value on String · 接线图](art/node-165.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,17 +106,7 @@ flowchart LR
 
 工作流标识 `CR Clip Input Switch`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Logic`
 
-```mermaid
-flowchart LR
-    N["CR Clip Input Switch"]
-    A["Input · INT"] -->|必填| N
-    B["clip1 · CLIP<br/>clip2 · CLIP"] -->|可选| N
-    N -->|输出| Z["CLIP<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀 CR Clip Input Switch · 接线图](art/node-166.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,17 +122,7 @@ flowchart LR
 
 工作流标识 `CR Conditioning Input Switch`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Logic`
 
-```mermaid
-flowchart LR
-    N["CR Conditioning Input Switch"]
-    A["Input · INT"] -->|必填| N
-    B["conditioning1 · CONDITIONING<br/>conditioning2 · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["CONDITIONING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀 CR Conditioning Input Switch · 接线图](art/node-167.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,17 +138,7 @@ flowchart LR
 
 工作流标识 `CR ControlNet Input Switch`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Logic`
 
-```mermaid
-flowchart LR
-    N["CR ControlNet Input Switch"]
-    A["Input · INT<br/>control_net1 · CONTROL_NET<br/>control_net2 · CONTROL_NET"] -->|必填| N
-    B["control_net1 · CONTROL_NET<br/>control_net2 · CONTROL_NET"] -->|可选| N
-    N -->|输出| Z["CONTROL_NET<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀 CR ControlNet Input Switch · 接线图](art/node-168.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,17 +156,7 @@ flowchart LR
 
 工作流标识 `CR Image Input Switch`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Logic`
 
-```mermaid
-flowchart LR
-    N["CR Image Input Switch"]
-    A["Input · INT"] -->|必填| N
-    B["image1 · IMAGE<br/>image2 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀 CR Image Input Switch · 接线图](art/node-169.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -256,17 +172,7 @@ flowchart LR
 
 工作流标识 `CR Image Input Switch (4 way)`　·　菜单 `🧩 Comfyroll Studio/🛠️ Utils/🔀 Logic`
 
-```mermaid
-flowchart LR
-    N["CR Image Input Switch (4 way)"]
-    A["Input · INT"] -->|必填| N
-    B["image1 · IMAGE<br/>image2 · IMAGE<br/>image3 · IMAGE<br/>image4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀 CR Image Input Switch (4 way) · 接线图](art/node-170.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

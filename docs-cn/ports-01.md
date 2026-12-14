@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Apply Model Merge`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/⛏️ Model Merge`
 
-```mermaid
-flowchart LR
-    N["CR Apply Model Merge"]
-    A["model_stack · MODEL_STACK<br/>merge_method · COMBO<br/>normalise_ratios · COMBO<br/>weight_factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>model_mix_info · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⛏️ CR Apply Model Merge · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +40,7 @@ flowchart LR
 
 工作流标识 `CR Model Merge Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/⛏️ Model Merge`
 
-```mermaid
-flowchart LR
-    N["CR Model Merge Stack"]
-    A["switch_1 · COMBO<br/>ckpt_name1 · COMBO<br/>model_ratio1 · FLOAT<br/>clip_ratio1 · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["model_stack · MODEL_STACK"] -->|可选| N
-    N -->|输出| Z["MODEL_STACK<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⛏️ CR Model Merge Stack · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +66,7 @@ flowchart LR
 
 工作流标识 `CR SDXL Base Prompt Encoder`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🌟 SDXL`
 
-```mermaid
-flowchart LR
-    N["CR SDXL Base Prompt Encoder"]
-    A["base_clip · CLIP<br/>pos_g · STRING<br/>pos_l · STRING<br/>neg_g · STRING<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌟 CR SDXL Base Prompt Encoder · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,15 +92,7 @@ flowchart LR
 
 工作流标识 `CR SDXL Prompt Mix Presets`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🌟 SDXL`
 
-```mermaid
-flowchart LR
-    N["CR SDXL Prompt Mix Presets"]
-    B["prompt_positive · STRING<br/>prompt_negative · STRING<br/>style_positive · STRING<br/>style_negative · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["pos_g · STRING<br/>pos_l · STRING<br/>pos_r · STRING<br/>neg_g · STRING<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌟 CR SDXL Prompt Mix Presets · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +115,7 @@ flowchart LR
 
 工作流标识 `CR SDXL Style Text`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🌟 SDXL`
 
-```mermaid
-flowchart LR
-    N["CR SDXL Style Text"]
-    A["positive_style · STRING<br/>negative_style · STRING"] -->|必填| N
-    N -->|输出| Z["positive_prompt_text_l · STRING<br/>negative_prompt_text_l · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌟 CR SDXL Style Text · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -173,15 +131,7 @@ flowchart LR
 
 工作流标识 `CR Pipe Switch`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🎷 Pipe`
 
-```mermaid
-flowchart LR
-    N["CR Pipe Switch"]
-    A["Input · INT<br/>pipe1 · PIPE_LINE<br/>pipe2 · PIPE_LINE"] -->|必填| N
-    N -->|输出| Z["PIPE_LINE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔀️ CR Pipe Switch · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -199,15 +149,7 @@ flowchart LR
 
 工作流标识 `CR Module Input`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🎷 Pipe/✈️ Module`
 
-```mermaid
-flowchart LR
-    N["CR Module Input"]
-    A["pipe · PIPE_LINE"] -->|必填| N
-    N -->|输出| Z["pipe · PIPE_LINE<br/>model · MODEL<br/>pos · CONDITIONING<br/>neg · CONDITIONING<br/>另有 7 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![✈️ CR Module Input · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,17 +172,7 @@ flowchart LR
 
 工作流标识 `CR Module Output`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🎷 Pipe/✈️ Module`
 
-```mermaid
-flowchart LR
-    N["CR Module Output"]
-    A["pipe · PIPE_LINE"] -->|必填| N
-    B["model · MODEL<br/>pos · CONDITIONING<br/>neg · CONDITIONING<br/>latent · LATENT<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["pipe · PIPE_LINE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![✈️ CR Module Output · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -263,15 +195,7 @@ flowchart LR
 
 工作流标识 `CR Module Pipe Loader`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🎷 Pipe/✈️ Module`
 
-```mermaid
-flowchart LR
-    N["CR Module Pipe Loader"]
-    B["model · MODEL<br/>pos · CONDITIONING<br/>neg · CONDITIONING<br/>latent · LATENT<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["pipe · PIPE_LINE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![✈️ CR Module Pipe Loader · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -293,15 +217,7 @@ flowchart LR
 
 工作流标识 `CR 8 Channel In`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🎷 Pipe/🚌 Bus`
 
-```mermaid
-flowchart LR
-    N["CR 8 Channel In"]
-    B["pipe · *<br/>ch1 · *<br/>ch2 · *<br/>ch3 · *<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["pipe · PIPE_LINE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🚌 CR 8 Channel In · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

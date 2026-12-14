@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Latent Batch Size`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR Latent Batch Size"]
-    A["latent · LATENT<br/>batch_size · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Latent Batch Size · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `CR Prompt Text`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR Prompt Text"]
-    A["prompt · STRING"] -->|必填| N
-    N -->|输出| Z["prompt · STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR Prompt Text · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `CR VAE Decode`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR VAE Decode"]
-    A["samples · LATENT<br/>vae · VAE<br/>tiled · BOOLEAN<br/>circular · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⚙️ CR VAE Decode · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `CR Seed`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR Seed"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["seed · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🌱 CR Seed · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,17 +82,7 @@ flowchart LR
 
 工作流标识 `CR Image Output`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR Image Output"]
-    A["images · IMAGE<br/>output_type · COMBO<br/>filename_prefix · STRING<br/>prefix_presets · COMBO<br/>另有 1 项"] -->|必填| N
-    B["trigger · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["trigger · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💾 CR Image Output · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,15 +102,7 @@ flowchart LR
 
 工作流标识 `CR Select Model`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📦 Core`
 
-```mermaid
-flowchart LR
-    N["CR Select Model"]
-    A["ckpt_name1 · COMBO<br/>ckpt_name2 · COMBO<br/>ckpt_name3 · COMBO<br/>ckpt_name4 · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>VAE<br/>ckpt_name · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔮 CR Select Model · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +124,7 @@ flowchart LR
 
 工作流标识 `CR Apply Multi Upscale`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔍 Upscale`
 
-```mermaid
-flowchart LR
-    N["CR Apply Multi Upscale"]
-    A["image · IMAGE<br/>resampling_method · COMBO<br/>supersample · COMBO<br/>rounding_modulus · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔍 CR Apply Multi Upscale · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,17 +142,7 @@ flowchart LR
 
 工作流标识 `CR Multi Upscale Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔍 Upscale`
 
-```mermaid
-flowchart LR
-    N["CR Multi Upscale Stack"]
-    A["switch_1 · COMBO<br/>upscale_model_1 · COMBO<br/>rescale_factor_1 · FLOAT<br/>switch_2 · COMBO<br/>另有 5 项"] -->|必填| N
-    B["upscale_stack · UPSCALE_STACK"] -->|可选| N
-    N -->|输出| Z["UPSCALE_STACK<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔍 CR Multi Upscale Stack · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,15 +165,7 @@ flowchart LR
 
 工作流标识 `CR Upscale Image`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔍 Upscale`
 
-```mermaid
-flowchart LR
-    N["CR Upscale Image"]
-    A["image · IMAGE<br/>upscale_model · COMBO<br/>mode · COMBO<br/>rescale_factor · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔍 CR Upscale Image · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -262,15 +186,7 @@ flowchart LR
 
 工作流标识 `CR Aspect Ratio`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/🔳 Aspect Ratio`
 
-```mermaid
-flowchart LR
-    N["CR Aspect Ratio"]
-    A["width · INT<br/>height · INT<br/>aspect_ratio · COMBO<br/>swap_dimensions · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>upscale_factor · FLOAT<br/>prescale_factor · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🔳 CR Aspect Ratio · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

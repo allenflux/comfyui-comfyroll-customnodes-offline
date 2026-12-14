@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `CR Output Flow Frames`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/⌨️ IO`
 
-```mermaid
-flowchart LR
-    N["CR Output Flow Frames"]
-    A["output_folder · COMBO<br/>current_image · IMAGE<br/>filename_prefix · STRING<br/>current_frame · INT"] -->|必填| N
-    B["interpolated_img · IMAGE<br/>output_path · STRING"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![⌨️ CR Output Flow Frames · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,15 +40,7 @@ flowchart LR
 
 工作流标识 `CR Cycle Images`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle Images (Legacy)"]
-    A["mode · COMBO<br/>image_list · IMAGE_LIST<br/>frame_interval · INT<br/>loops · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle Images (Legacy) · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,17 +58,7 @@ flowchart LR
 
 工作流标识 `CR Cycle Images Simple`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle Images Simple (Legacy)"]
-    A["mode · COMBO<br/>frame_interval · INT<br/>loops · INT<br/>current_frame · INT"] -->|必填| N
-    B["image_1 · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle Images Simple (Legacy) · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +81,7 @@ flowchart LR
 
 工作流标识 `CR Cycle LoRAs`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle LoRAs (Legacy)"]
-    A["mode · COMBO<br/>model · MODEL<br/>clip · CLIP<br/>lora_list · LORA_LIST<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle LoRAs (Legacy) · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +102,7 @@ flowchart LR
 
 工作流标识 `CR Cycle Models`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle Models (Legacy)"]
-    A["mode · COMBO<br/>model · MODEL<br/>clip · CLIP<br/>model_list · MODEL_LIST<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>VAE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle Models (Legacy) · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +124,7 @@ flowchart LR
 
 工作流标识 `CR Cycle Text`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle Text (Legacy)"]
-    A["mode · COMBO<br/>text_list · TEXT_LIST<br/>frame_interval · INT<br/>loops · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle Text (Legacy) · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,17 +142,7 @@ flowchart LR
 
 工作流标识 `CR Cycle Text Simple`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Cycle Text Simple (Legacy)"]
-    A["mode · COMBO<br/>frame_interval · INT<br/>loops · INT<br/>current_frame · INT"] -->|必填| N
-    B["text_1 · STRING<br/>text_2 · STRING<br/>text_3 · STRING<br/>text_4 · STRING<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["STRING<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Cycle Text Simple (Legacy) · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +165,7 @@ flowchart LR
 
 工作流标识 `CR Image List`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Image List (Legacy)"]
-    B["image_1 · IMAGE<br/>alias1 · STRING<br/>image_2 · IMAGE<br/>alias2 · STRING<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["IMAGE_LIST<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Image List (Legacy) · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,15 +189,7 @@ flowchart LR
 
 工作流标识 `CR Image List Simple`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR Image List Simple (Legacy)"]
-    B["image_1 · IMAGE<br/>image_2 · IMAGE<br/>image_3 · IMAGE<br/>image_4 · IMAGE<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE_LIST_SIMPLE<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR Image List Simple (Legacy) · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -286,17 +208,7 @@ flowchart LR
 
 工作流标识 `CR LoRA List`　·　菜单 `🧩 Comfyroll Studio/🎥 Animation/💀 Legacy`
 
-```mermaid
-flowchart LR
-    N["CR LoRA List (Legacy)"]
-    A["lora_name1 · COMBO<br/>alias1 · STRING<br/>model_strength_1 · FLOAT<br/>clip_strength_1 · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["lora_list · lora_LIST"] -->|可选| N
-    N -->|输出| Z["LORA_LIST<br/>show_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CR LoRA List (Legacy) · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI\_Comfyroll\_CustomNodes · 接线图册
+# Comfyroll Custom Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CR Apply LoRA Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["CR Apply LoRA Stack"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_stack · LORA_STACK"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💊 CR Apply LoRA Stack · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `CR Load LoRA`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["CR Load LoRA"]
-    A["model · MODEL<br/>clip · CLIP<br/>switch · COMBO<br/>lora_name · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💊 CR Load LoRA · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,17 +58,7 @@ flowchart LR
 
 工作流标识 `CR LoRA Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["CR LoRA Stack"]
-    A["switch_1 · COMBO<br/>lora_name_1 · COMBO<br/>model_weight_1 · FLOAT<br/>clip_weight_1 · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["lora_stack · LORA_STACK"] -->|可选| N
-    N -->|输出| Z["LORA_STACK<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💊 CR LoRA Stack · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,17 +84,7 @@ flowchart LR
 
 工作流标识 `CR Random LoRA Stack`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["CR Random LoRA Stack"]
-    A["exclusive_mode · COMBO<br/>stride · INT<br/>force_randomize_after_stride · COMBO<br/>lora_name_1 · COMBO<br/>另有 14 项"] -->|必填| N
-    B["lora_stack · LORA_STACK"] -->|可选| N
-    N -->|输出| Z["LORA_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💊 CR Random LoRA Stack · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,17 +115,7 @@ flowchart LR
 
 工作流标识 `CR Random Weight LoRA`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["CR Random Weight LoRA"]
-    A["stride · INT<br/>force_randomize_after_stride · COMBO<br/>lora_name · COMBO<br/>switch · COMBO<br/>另有 3 项"] -->|必填| N
-    B["lora_stack · LORA_STACK"] -->|可选| N
-    N -->|输出| Z["LORA_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![💊 CR Random Weight LoRA · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,17 +135,7 @@ flowchart LR
 
 工作流标识 `CR XY From Folder`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📉 XY Grid`
 
-```mermaid
-flowchart LR
-    N["CR XY From Folder"]
-    A["image_folder · COMBO<br/>start_index · INT<br/>end_index · INT<br/>max_columns · INT<br/>另有 4 项"] -->|必填| N
-    B["trigger · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>trigger · BOOLEAN<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📉 CR XY From Folder · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +158,7 @@ flowchart LR
 
 工作流标识 `CR XY Index`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📉 XY Grid`
 
-```mermaid
-flowchart LR
-    N["CR XY Index"]
-    A["x_columns · INT<br/>y_rows · INT<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["x · INT<br/>y · INT<br/>show_help · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📉 CR XY Index · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,15 +175,7 @@ flowchart LR
 
 工作流标识 `CR XY Interpolate`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📉 XY Grid`
 
-```mermaid
-flowchart LR
-    N["CR XY Interpolate"]
-    A["x_columns · INT<br/>x_start_value · FLOAT<br/>x_step · FLOAT<br/>x_annotation_prepend · STRING<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["X · FLOAT<br/>Y · FLOAT<br/>x_annotation · STRING<br/>y_annotation · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📉 CR XY Interpolate · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -274,15 +202,7 @@ flowchart LR
 
 工作流标识 `CR XY List`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📉 XY Grid`
 
-```mermaid
-flowchart LR
-    N["CR XY List"]
-    A["index · INT<br/>list1 · STRING<br/>x_prepend · STRING<br/>x_append · STRING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["X · STRING<br/>Y · STRING<br/>x_annotation · STRING<br/>y_annotation · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📉 CR XY List · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -308,17 +228,7 @@ flowchart LR
 
 工作流标识 `CR XY Save Grid Image`　·　菜单 `🧩 Comfyroll Studio/✨ Essential/📉 XY Grid`
 
-```mermaid
-flowchart LR
-    N["CR XY Save Grid Image"]
-    A["mode · COMBO<br/>output_folder · COMBO<br/>image · IMAGE<br/>filename_prefix · STRING<br/>另有 1 项"] -->|必填| N
-    B["output_path · STRING<br/>trigger · BOOLEAN"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![📉 CR XY Save Grid Image · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
